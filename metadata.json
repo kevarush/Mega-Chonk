@@ -1,0 +1,6 @@
+{
+  "name": "Belly Bounce: Operation Doof",
+  "description": "A physics-based comedy arcade game where you start with pizza, devour increasingly chaotic foods to grow fatter, bounce on crowds, and belly-slam Dr. Heinz Doofenshmirtz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
